@@ -6,6 +6,8 @@ The numbers come from two sources that can be used together. Real purchase, cart
 
 Product page: [kishansavaliya.com/magento-2-live-activity.html](https://kishansavaliya.com/magento-2-live-activity.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Six notification types: recent purchases, cart additions, wishlist additions, live viewers count, trending products and low stock alerts, each of which can be switched on or off.
@@ -204,7 +206,7 @@ The tables `panth_live_activity` and `panth_live_activity_stats` and the `live_a
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-live-activity.html](https://kishansavaliya.com/magento-2-live-activity.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-live-activity/issues](https://github.com/mage2sk/module-live-activity/issues)
 

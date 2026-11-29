@@ -210,6 +210,10 @@ The tables `panth_live_activity` and `panth_live_activity_stats` and the `live_a
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-live-activity/issues](https://github.com/mage2sk/module-live-activity/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) walks an administrator through installation, verifying the extension is active, each configuration group, the featured product picker, fake names and locations, how notifications work and troubleshooting.
